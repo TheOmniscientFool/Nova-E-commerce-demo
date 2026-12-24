@@ -65,7 +65,7 @@ body::after {
   z-index: -1;
   pointer-events: none;
 
-  /* Soft circular flakes instead of tall rain streaks */
+ 
   background-image:
     radial-gradient(circle at 20px 30px, rgba(255, 255, 255, 0.65) 2px, transparent 3px),
     radial-gradient(circle at 85px 110px, rgba(226, 232, 240, 0.45) 3px, transparent 4px),
@@ -428,7 +428,6 @@ button
   color: var(--accent-cyan);
 }
 
-/* ---------- Section Bar ---------- */
 .section-bar {
   display: flex;
   align-items: center;
@@ -461,7 +460,7 @@ button
   color: var(--text-muted);
 }
 
-/* ---------- View 2: Bento Catalog ---------- */
+
 .bento-grid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr 1.1fr;
@@ -489,7 +488,7 @@ button
   box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
 }
 
-/* Exact wireframe placement: left tall, middle stacked, right tall */
+
 .bento-card.slot-left {
   grid-column: 1;
   grid-row: 1 / 3;
@@ -537,7 +536,7 @@ button
   display: none;
 }
 
-/* ---------- View 3: Product Detail ---------- */
+
 .detail-layout {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
@@ -665,7 +664,7 @@ button
   background: rgba(56, 189, 248, 0.1);
 }
 
-/* ---------- Toast ---------- */
+
 .toast {
   position: fixed;
   bottom: 24px;
@@ -687,7 +686,7 @@ button
   transform: translateX(-50%) translateY(0);
 }
 
-/* ---------- Responsive ---------- */
+
 @media (max-width: 960px) {
   .hero {
     grid-template-columns: 1fr;

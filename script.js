@@ -6,7 +6,7 @@ const PRODUCTS = [
     category: "Gaming Laptop",
     price: "₹1,84,990",
     slot: "slot-left",
-    // IMAGE PLACEHOLDER: e.g. "assets/nova-blade-16.png"
+    
     image: "b401aa485f015d0e62242f52f805ee3c.png",
     imageLabel: "Laptop Image",
     description:
@@ -25,7 +25,7 @@ const PRODUCTS = [
     category: "Audio Headset",
     price: "₹11,490",
     slot: "slot-top",
-    // IMAGE PLACEHOLDER: e.g. "assets/pulse-x7.png"
+    
     image: "72a4aa8bb685e63b9bf89c66ef206804.png",
     imageLabel: "Headset Image",
     description:
@@ -44,7 +44,7 @@ const PRODUCTS = [
     category: "Controller",
     price: "₹6,990",
     slot: "slot-bottom",
-    // IMAGE PLACEHOLDER: e.g. "assets/arc-pro.png"
+    
     image: "fbacce97ead93238207686dbb7a1ef32.png",
     imageLabel: "Controller Image",
     description:
@@ -63,7 +63,7 @@ const PRODUCTS = [
     category: "Desktop PC",
     price: "₹2,29,990",
     slot: "slot-right",
-    // IMAGE PLACEHOLDER: e.g. "assets/vortex-rig.png"
+   
     image: "fe7ab08a9c3d06a77aa18e7d827b7c60.png",
     imageLabel: "PC Tower Image",
     description:
@@ -123,7 +123,7 @@ function updateNavActive(viewName) {
   });
 }
 
-// Render Catalog Bento Grid
+
 function renderCatalog(filterText = "") {
   const query = filterText.trim().toLowerCase();
   const filtered = PRODUCTS.filter(
@@ -139,7 +139,7 @@ function renderCatalog(filterText = "") {
     const card = document.createElement("article");
     card.className = `bento-card ${product.slot}`;
 
-    // IMAGE PLACEHOLDER: Automatically uses <img> once you set product.image above
+   
     const mediaHTML = product.image
       ? `<img src="${product.image}" alt="${product.name}" />`
       : `<span>${product.imageLabel}</span>`;
@@ -157,7 +157,7 @@ function renderCatalog(filterText = "") {
   });
 }
 
-// Populate and open Product Detail screen
+
 function openProductDetail(productId) {
   const product = PRODUCTS.find((p) => p.id === productId);
   if (!product) return;
@@ -171,7 +171,7 @@ function openProductDetail(productId) {
   document.getElementById("detailDesc").textContent = product.description;
 
   const detailImage = document.getElementById("detailImage");
-  // IMAGE PLACEHOLDER: Displays your image when product.image is provided
+
   detailImage.innerHTML = product.image
     ? `<img src="${product.image}" alt="${product.name}" />`
     : `<span>${product.imageLabel} Placeholder</span>`;
@@ -194,7 +194,7 @@ function showToast(message) {
   toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
 }
 
-// Event Listeners
+
 document.getElementById("logoBtn").addEventListener("click", () => switchView("home"));
 document.getElementById("seeMoreBtn").addEventListener("click", () => switchView("catalog"));
 
@@ -232,5 +232,5 @@ document.getElementById("cartBtn").addEventListener("click", () => {
   showToast(`You have ${cartCount} item${cartCount === 1 ? "" : "s"} in your cart`);
 });
 
-// Initial render
+
 renderCatalog();
