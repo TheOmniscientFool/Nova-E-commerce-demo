@@ -23,7 +23,7 @@ const PRODUCTS = [
     id: "headset",
     name: "Pulse X7 Wireless",
     category: "Audio Headset",
-    price: "₹11,490",
+    price: "7,490",
     slot: "slot-top",
     
     image: "72a4aa8bb685e63b9bf89c66ef206804.png",
@@ -42,7 +42,7 @@ const PRODUCTS = [
     id: "controller",
     name: "Arc Pro Wireless Controller",
     category: "Controller",
-    price: "₹6,990",
+    price: "₹2,990",
     slot: "slot-bottom",
     
     image: "fbacce97ead93238207686dbb7a1ef32.png",
