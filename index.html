@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA | Gaming Equipment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Shared Top Navigation & Search Bar -->
+  <header class="topbar">
+    <button class="brand-btn" id="logoBtn" aria-label="Nova Home">
+      <span class="brand-mark"></span>
+      <span class="brand-text">NOVA</span>
+    </button>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search headsets, laptops, controllers, rigs..."
+        autocomplete="off"
+      />
+      <nav class="nav-links">
+        <button class="nav-link active" data-view="home">Home</button>
+        <button class="nav-link" data-view="catalog">Catalog</button>
+        <button class="cart-btn" id="cartBtn" aria-label="Shopping Cart">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="stage">
+
+    <!-- ================= VIEW 1: HOME ================= -->
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="hero-logo-box">NOVA</div>
+          <p class="hero-tagline">
+            One-stop shop for all your gaming gear. From headsets to laptops, controllers to rigs, we have everything you need to level up your gaming experience.
+          </p>
+          <button class="cta-btn" id="seeMoreBtn">
+            <span>See more</span>
+            <span class="cta-arrow" aria-hidden="true">➜</span>
+          </button>
+        </div>
+
+        <!-- Overlapping 3-card fan from wireframe -->
+        <div class="hero-showcase" id="heroShowcase">
+          <article class="fan-card fan-left" data-product-id="headset">
+            <!-- IMAGE PLACEHOLDER: Hero Headset Card (render inside .img-placeholder or replace with <img>) -->
+            <div class="img-placeholder">
+              <img src="72a4aa8bb685e63b9bf89c66ef206804.png" alt="Pulse X7 Wireless Headset" />
+            </div>
+            <div class="fan-meta">
+              <span class="fan-tag">Audio</span>
+              <h3>Pulse X7 Wireless</h3>
+            </div>
+          </article>
+
+          <article class="fan-card fan-center" data-product-id="laptop">
+            <!-- IMAGE PLACEHOLDER: Hero Laptop Card -->
+            <div class="img-placeholder">
+              <img src="b401aa485f015d0e62242f52f805ee3c.png" alt="Nova Blade 16 OLED Laptop" />
+            </div>
+            <div class="fan-meta">
+              <span class="fan-tag">Featured</span>
+              <h3>Nova Blade 16 OLED</h3>
+            </div>
+          </article>
+
+          <article class="fan-card fan-right" data-product-id="pc">
+            <!-- IMAGE PLACEHOLDER: Hero PC Tower Card -->
+            <div class="img-placeholder">
+              <img src="fe7ab08a9c3d06a77aa18e7d827b7c60.png" alt="Vortex Rig Pro Desktop" />
+            </div>
+            <div class="fan-meta">
+              <span class="fan-tag">Desktop</span>
+              <h3>Vortex Rig Pro</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 2: CATALOG ("SEE MORE") ================= -->
+    <section id="view-catalog" class="view">
+      <div class="section-bar">
+        <button class="back-btn" data-back="home">← Back to Home</button>
+        <h2 class="section-title">All Equipment</h2>
+      </div>
+
+      <!-- Asymmetric 3-column bento grid matching wireframe -->
+      <div class="bento-grid" id="bentoGrid">
+        <!-- Populated dynamically by script.js so search filtering works smoothly -->
+      </div>
+
+      <p class="empty-state hidden" id="emptyState">
+        No gear matched your search. Try "headset", "laptop", "controller", or "pc".
+      </p>
+    </section>
+
+    <!-- ================= VIEW 3: PRODUCT DETAILS ================= -->
+    <section id="view-detail" class="view">
+      <div class="section-bar">
+        <button class="back-btn" data-back="catalog">← Back to Catalog</button>
+        <span class="breadcrumb" id="detailBreadcrumb">Catalog / Product</span>
+      </div>
+
+      <div class="detail-layout">
+        <div class="detail-left">
+          <div class="detail-media">
+            <!-- IMAGE PLACEHOLDER: Main Product Detail Image (updated via script.js) -->
+            <div class="img-placeholder large" id="detailImage">
+              <span>Product Image Placeholder</span>
+            </div>
+          </div>
+          <div class="detail-thumbs" id="detailThumbs">
+            <!-- Small secondary preview/highlight box matching wireframe bottom-left -->
+          </div>
+        </div>
+
+        <div class="detail-right">
+          <span class="detail-category" id="detailCategory">Category</span>
+          <h1 class="detail-title" id="detailTitle">Product Name</h1>
+          <div class="detail-price-row">
+            <span class="detail-price" id="detailPrice">₹0</span>
+            <span class="detail-stock">In Stock</span>
+          </div>
+          <p class="detail-desc" id="detailDesc">Product description.</p>
+
+          <ul class="detail-specs" id="detailSpecs"></ul>
+
+          <div class="detail-actions">
+            <button class="cta-btn primary-full" id="addToCartBtn">Add to Cart</button>
+            <button class="ghost-btn" id="buyNowBtn">Quick Buy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
